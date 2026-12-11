@@ -1,0 +1,11 @@
+﻿instancia,algoritmo,repeticion,estado,tiempo_segundos,memoria_pico_mb,numero_soluciones,error
+instance_25.json,Heuristica geometrica,1,correcto,0.347403,0.139,1,
+instance_25.json,Heuristica geometrica,2,correcto,0.306021,0.1323,1,
+instance_25.json,Heuristica geometrica,3,correcto,0.310719,0.1322,1,
+instance_25.json,Heuristica geometrica,4,correcto,0.304234,0.1322,1,
+instance_25.json,Heuristica geometrica,5,correcto,0.303632,0.1322,1,
+instance_25.json,Simulated Annealing,1,correcto,3.462822,0.2981,1,
+instance_25.json,Simulated Annealing,2,correcto,2.915253,0.2723,1,
+instance_25.json,Simulated Annealing,3,correcto,2.906149,0.2723,1,
+instance_25.json,Simulated Annealing,4,correcto,2.87643,0.2723,1,
+instance_25.json,Simulated Annealing,5,correcto,2.95657,0.2723,1,

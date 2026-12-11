@@ -1,0 +1,11 @@
+﻿instancia,algoritmo,repeticion,estado,tiempo_segundos,memoria_pico_mb,numero_soluciones,error
+instance_20.json,Heuristica geometrica,1,sin_solucion,0.201153,0.1264,0,No se encontro una solucion factible.
+instance_20.json,Heuristica geometrica,2,sin_solucion,0.180641,0.0904,0,No se encontro una solucion factible.
+instance_20.json,Heuristica geometrica,3,sin_solucion,0.184791,0.0904,0,No se encontro una solucion factible.
+instance_20.json,Heuristica geometrica,4,sin_solucion,0.196218,0.0904,0,No se encontro una solucion factible.
+instance_20.json,Heuristica geometrica,5,sin_solucion,0.18967,0.0904,0,No se encontro una solucion factible.
+instance_20.json,Simulated Annealing,1,sin_solucion,0.38565,0.2052,0,No se encontro una solucion factible.
+instance_20.json,Simulated Annealing,2,sin_solucion,0.398166,0.1844,0,No se encontro una solucion factible.
+instance_20.json,Simulated Annealing,3,sin_solucion,0.382832,0.1844,0,No se encontro una solucion factible.
+instance_20.json,Simulated Annealing,4,sin_solucion,0.402964,0.1844,0,No se encontro una solucion factible.
+instance_20.json,Simulated Annealing,5,sin_solucion,0.417985,0.1844,0,No se encontro una solucion factible.
